@@ -21,7 +21,7 @@ const PackageCard = ({ pkg, image, index, variant = "primary" }: PackageCardProp
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.5, delay: index * 0.15 }}
-        className={`group relative cursor-pointer overflow-hidden rounded-2xl border border-border bg-card ${
+        className={`package-3d group relative cursor-pointer overflow-hidden rounded-2xl border border-border bg-card ${
           variant === "accent" ? "card-glow-accent" : "card-glow"
         } transition-all duration-300 hover:shadow-xl`}
         onClick={() => setOpen(true)}

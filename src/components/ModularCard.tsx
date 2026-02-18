@@ -20,9 +20,7 @@ const ModularCard = ({ product, index }: ModularCardProps) => {
         onClick={() => setOpen(true)}
       >
         <motion.div
-          className="overflow-hidden rounded-xl border border-border bg-card transition-all duration-300 hover:shadow-lg"
-          whileHover={{ y: -4 }}
-          transition={{ duration: 0.2 }}
+          className="package-3d overflow-hidden rounded-xl border border-border bg-card transition-all duration-300 hover:shadow-lg"
         >
           <div className="relative h-36 overflow-hidden bg-secondary">
             <img
